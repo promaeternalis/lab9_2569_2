@@ -30,6 +30,6 @@ int main()
 		character = "Brook";
 	}
 
-	cout << "\nYour character = " << character << "\n";
+	cout << "Your character = " << character << "\n";
 	return 0;
 }
